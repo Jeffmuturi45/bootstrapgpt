@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="static/css/bootstrap.min.css">
+    <title>Document</title>
+</head>
+
+<!--start navbar-->
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+        <a class="navbar-brand text-dark fs-6" href="#">JEFF MUTURI</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0 text-center">
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="#">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Link</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Gallery
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">Projects</a></li>
+                        <li><a class="dropdown-item" href="#">About</a></li>
+                        <!--            <li><hr class="dropdown-divider"></li>-->
+                        <li><a class="dropdown-item" href="#">Contact</a></li>
+                    </ul>
+                </li>
+                <!--        <li class="nav-item">-->
+                <!--          <a class="nav-link disabled" aria-disabled="true">Disabled</a>-->
+                <!--        </li>-->
+            </ul>
+            <form class="d-flex" role="search">
+                <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+                <button class="btn btn-outline-success" type="submit">Search</button>
+            </form>
+        </div>
+    </div>
+</nav>
+<!--end navbar-->
+<div class="container-fluid bg-primary py-5 text-center text-white">
+    <h2>WELCOME TO SAFARICOM</h2>
+</div>
+
+<!--carousel start-->
+<div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+        <div class="carousel-item active">
+            <img src="static/img/router.jpeg" class="d-block w-25 img-fluid" alt="EXPON ROUTER">
+        </div>
+        <div class="carousel-item">
+            <img src="static/img/desktop.jpeg" class="d-block w-25 img-fluid" alt="DESKTOP COMPUTER">
+        </div>
+        <div class="carousel-item">
+            <img src="static/img/router.jpeg" class="d-block w-25" alt="...">
+        </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+    </button>
+</div>
+<hr>
+<!--end carousel-->
+
+<div class="container">
+    <div class="row">
+        <div class="col-4 mt-5">
+            <h2 class="text-dark">COLUMN ONE</h2>
+            <p class="text-primary">Lorem ipsum dolor sit amet, consectetur adipisicing elit. A adipisci atque delectus, excepturi explicabo labore maiores molestias mollitia nisi nulla, perspiciatis porro quia recusandae repellat sapiente soluta tempora vitae voluptatem.</p>
+        </div>
+        <div class="col-4 mt-5">
+            <h2>COLUMN TWO</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Culpa cupiditate id nemo nisi quisquam soluta, vitae! Alias architecto assumenda consequatur eum ipsa magni nisi nobis numquam quasi repellat similique, voluptates!</p>
+        </div>
+        <div class="col-4 mt-5">
+            <h2>COLUMN THREE</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ab beatae consectetur consequuntur cumque dignissimos dolore, eum exercitationem explicabo facilis hic in mollitia nisi officia perferendis placeat ratione veritatis. Consequuntur, labore.</p>
+        </div>
+    </div>
+    <br>
+    <hr>
+
+    <!-- div1   -->
+    <div class="container">
+        <div class="row">
+            <div class="col-sm-4">
+                <div class="card" style="width: 18rem;">
+                    <img src="static/img/router.jpeg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">EXPON ROUTER</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                        <a href="#" class="btn btn-success">SHOP</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-sm-4">
+                <div class="card" style="width: 18rem;">
+                    <img src="static/img/desktop.jpeg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">DESKTOP COMPUTER</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                        <a href="#" class="btn btn-success">SHOP</a>
+                    </div>
+                </div>
+            </div>
+            <!---->
+            <div class="col-sm-4">
+                <div class="card" style="width: 18rem;">
+                    <img src="static/img/desktop.jpeg" class="card-img-top" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title">DESKTOP COMPUTER</h5>
+                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                        <a href="#" class="btn btn-success">SHOP</a>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <button class="btn btn-success"><i class="bi bi-facebook"></i></button>
+<script src="static/js/bootstrap.bundle.min.js"></script>
+        </body>
+
+</html>
